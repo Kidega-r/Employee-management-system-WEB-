@@ -1,0 +1,18 @@
+.attendance-qr-page { display: grid; justify-items: center; gap: 22px; padding: 18px 0 34px; text-align: center; }
+.attendance-qr-heading { max-width: 560px; }
+.attendance-qr-heading .admin-eyebrow { margin-bottom: 8px; }
+.attendance-qr-heading h1 { margin: 0; color: #234231; font-size: clamp(24px, 3vw, 34px); font-weight: 630; letter-spacing: -1px; }
+.attendance-qr-heading > p:last-child { margin: 10px 0 0; color: #78877c; font-size: 12px; line-height: 1.6; }
+.attendance-qr-card { display: grid; min-width: min(100%, 350px); min-height: 385px; align-content: center; justify-items: center; gap: 12px; padding: 28px; background: white; border: 1px solid #e4ece3; border-radius: 18px; box-shadow: 0 12px 32px #173d2d0c; }
+.attendance-qr-image { display: grid; width: 292px; height: 292px; place-items: center; background: white; border-radius: 8px; }
+.attendance-qr-card > strong { color: #286341; font-size: 21px; font-variant-numeric: tabular-nums; }
+.attendance-qr-card > span, .attendance-qr-note { color: #78877c; font-size: 10px; }
+.attendance-qr-note { max-width: 390px; margin: 0; text-align: center; line-height: 1.6; }
+.attendance-qr-error { max-width: 290px; padding: 12px; color: #9c352d; background: #fff2f0; border: 1px solid #f3d5d0; border-radius: 8px; font-size: 11px; line-height: 1.5; }
+.attendance-qr-loading { color: #78877c; font-size: 12px; }
+
+@media (max-width: 420px) {
+  .attendance-qr-card { min-width: 0; width: 100%; padding: 18px; }
+  .attendance-qr-image { width: min(292px, 100%); height: auto; aspect-ratio: 1; }
+  .attendance-qr-image svg { width: 100%; height: auto; }
+}

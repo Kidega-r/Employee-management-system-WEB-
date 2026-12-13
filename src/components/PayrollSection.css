@@ -1,0 +1,40 @@
+.payroll-section > .admin-section-hint {
+  line-height: 1.6;
+}
+
+.payroll-panel {
+  border-top: 1px solid #edf1ee;
+  margin-top: 28px;
+  padding-top: 24px;
+}
+
+.payroll-panel-heading h3 {
+  color: #172033;
+  margin: 0;
+}
+
+.payroll-workflow-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.payroll-action-cell .payroll-workflow-actions {
+  align-items: center;
+  margin-top: 14px;
+}
+
+.payroll-workflow-actions button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.payroll-notes-field {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 640px) {
+  .payroll-notes-field {
+    grid-column: auto;
+  }
+}

@@ -1,0 +1,201 @@
+html[data-theme="dark"] {
+  color-scheme: dark;
+  background: #101712;
+  color: #e4ece5;
+}
+
+html[data-theme="dark"] body {
+  color: #e4ece5;
+  background: #101712;
+}
+
+html[data-theme="dark"] .employee-dashboard,
+html[data-theme="dark"] .admin-dashboard {
+  color: #e4ece5;
+  background: #101712;
+}
+
+html[data-theme="dark"] .employee-sidebar,
+html[data-theme="dark"] .admin-sidebar {
+  color: #e0e9e1;
+  background: #17231b;
+  border-color: #26382b;
+}
+
+html[data-theme="dark"] .employee-topbar,
+html[data-theme="dark"] .admin-topbar,
+html[data-theme="dark"] .employee-panel,
+html[data-theme="dark"] .admin-section,
+html[data-theme="dark"] .admin-record-form,
+html[data-theme="dark"] .admin-table-wrap,
+html[data-theme="dark"] .employee-table-wrap,
+html[data-theme="dark"] .employee-popover,
+html[data-theme="dark"] .employee-stat-card,
+html[data-theme="dark"] .admin-stat-card,
+html[data-theme="dark"] .admin-report-card,
+html[data-theme="dark"] .security-settings-nav,
+html[data-theme="dark"] .security-card {
+  color: #e0e9e1;
+  background: #19251d;
+  border-color: #2b3c30;
+  box-shadow: 0 6px 20px #00000024;
+}
+
+html[data-theme="dark"] .security-settings-heading h1,
+html[data-theme="dark"] .security-card-heading h2,
+html[data-theme="dark"] .security-password-field,
+html[data-theme="dark"] .settings-identity b,
+html[data-theme="dark"] .settings-profile-grid dd,
+html[data-theme="dark"] .settings-option b,
+html[data-theme="dark"] .settings-activity-list b,
+html[data-theme="dark"] .employee-panel-heading h2,
+html[data-theme="dark"] .employee-stat-card strong,
+html[data-theme="dark"] .admin-panel-heading h2,
+html[data-theme="dark"] .admin-stat-copy strong {
+  color: #e1ebe2;
+}
+
+html[data-theme="dark"] .security-settings-nav button {
+  color: #bdcbbf;
+}
+
+html[data-theme="dark"] .security-settings-nav button:hover,
+html[data-theme="dark"] .security-settings-nav button.active {
+  color: #b5e2bd;
+  background: #263a2b;
+}
+
+html[data-theme="dark"] .security-password-input,
+html[data-theme="dark"] .settings-select-field select,
+html[data-theme="dark"] .employee-form input,
+html[data-theme="dark"] .employee-form select,
+html[data-theme="dark"] .employee-form textarea,
+html[data-theme="dark"] .admin-form-grid input,
+html[data-theme="dark"] .admin-form-grid select,
+html[data-theme="dark"] .admin-form-grid textarea {
+  color: #e1ebe2;
+  background-color: #17221a;
+  border-color: #35483a;
+}
+
+html[data-theme="dark"] .security-password-input input {
+  color: #e1ebe2;
+  background: transparent;
+}
+
+html[data-theme="dark"] .settings-readonly-note,
+html[data-theme="dark"] .settings-feature-note,
+html[data-theme="dark"] .settings-empty,
+html[data-theme="dark"] .settings-option,
+html[data-theme="dark"] .settings-profile-grid,
+html[data-theme="dark"] .settings-profile-grid > div,
+html[data-theme="dark"] .settings-activity-list article,
+html[data-theme="dark"] .security-card-heading,
+html[data-theme="dark"] .security-form-footer {
+  border-color: #2b3c30;
+}
+
+html[data-theme="dark"] .settings-readonly-note,
+html[data-theme="dark"] .settings-feature-note {
+  color: #b5c3b7;
+  background: #1e2b21;
+}
+
+html[data-theme="dark"] .employee-table th,
+html[data-theme="dark"] .admin-table-wrap th {
+  color: #c6d2c8;
+  background: #202e24;
+}
+
+html[data-theme="dark"] .employee-table td,
+html[data-theme="dark"] .admin-table-wrap td {
+  color: #d2ddd4;
+  border-color: #2b3c30;
+}
+
+html[data-theme="dark"] .employee-table tr:hover td,
+html[data-theme="dark"] .admin-table-wrap tr:hover td {
+  background: #202e24;
+}
+
+html[data-theme="dark"] .employee-content,
+html[data-theme="dark"] .admin-main {
+  color: #d5e0d7;
+}
+
+html[data-theme="dark"] .admin-section-heading h2,
+html[data-theme="dark"] .employee-overview-title h2,
+html[data-theme="dark"] .employee-section-heading h2,
+html[data-theme="dark"] .employee-panel h2 {
+  color: #e1ebe2;
+}
+
+html[data-theme="dark"] .employee-user-trigger,
+html[data-theme="dark"] .employee-popover-title b,
+html[data-theme="dark"] .employee-notifications article b {
+  color: #e0e9e1;
+}
+
+html[data-theme="dark"] .workspace-modal {
+  color: #dce7de;
+  background: #19251d;
+  border-color: #344638;
+}
+
+html[data-theme="dark"] .workspace-modal-header,
+html[data-theme="dark"] .workspace-modal-footer {
+  border-color: #2b3c30;
+}
+
+html[data-theme="dark"] .workspace-modal-header h2 {
+  color: #e4ece5;
+}
+
+html[data-theme="dark"] .workspace-modal-header p {
+  color: #a7c7a8;
+}
+
+html[data-theme="dark"] .workspace-modal-body,
+html[data-theme="dark"] .workspace-confirmation-message {
+  color: #c2d0c4;
+}
+
+html[data-theme="dark"] .workspace-modal-footer {
+  background: #17221a;
+}
+
+html[data-theme="dark"] .workspace-modal-close,
+html[data-theme="dark"] .workspace-modal-secondary {
+  color: #d0ddd2;
+  background: #202e24;
+  border-color: #3a4d3d;
+}
+
+html[data-theme="dark"] .workspace-modal-close:hover {
+  color: #c4e6c6;
+  background: #263a2b;
+}
+
+html[data-density="compact"] .employee-topbar,
+html[data-density="compact"] .admin-topbar {
+  min-height: 58px;
+}
+
+html[data-density="compact"] .employee-panel,
+html[data-density="compact"] .admin-panel,
+html[data-density="compact"] .security-card {
+  padding: 16px;
+}
+
+html[data-density="compact"] .employee-stat-card,
+html[data-density="compact"] .admin-stat-card {
+  padding: 15px;
+}
+
+html[data-density="compact"] .employee-table th,
+html[data-density="compact"] .employee-table td,
+html[data-density="compact"] .admin-table th,
+html[data-density="compact"] .admin-table td {
+  padding-top: 8px;
+  padding-bottom: 8px;
+}

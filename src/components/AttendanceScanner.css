@@ -1,0 +1,16 @@
+.attendance-scanner-card { width: min(100%, 540px); align-self: center; justify-self: center; padding: clamp(22px, 5vw, 38px); background: white; border: 1px solid #e5ece4; border-radius: 22px; box-shadow: 0 22px 65px #23392914; }
+.attendance-scanner-back { padding: 0; color: #496b54; background: transparent; border: 0; cursor: pointer; font: inherit; font-size: 10px; font-weight: 620; }
+.attendance-scanner-card .overline { margin: 22px 0 8px; }
+.attendance-scanner-card h1 { margin: 0; color: #24382b; font-size: 29px; font-weight: 590; letter-spacing: -1px; }
+.attendance-scanner-description { color: #77857b; font-size: 12px; line-height: 1.6; }
+.attendance-camera-frame { position: relative; display: grid; min-height: 250px; place-items: center; overflow: hidden; margin: 18px 0; background: #15291f; border: 1px solid #dce8dc; border-radius: 13px; }
+.attendance-camera-frame video { display: block; width: 100%; max-height: 340px; object-fit: cover; }
+.attendance-camera-frame > span { position: absolute; color: #d9e8dc; font-size: 11px; }
+.attendance-scanner-message { padding: 10px 12px; border-radius: 8px; font-size: 11px; line-height: 1.5; }
+.attendance-scanner-message.error { color: #9c352d; background: #fff2f0; border: 1px solid #f3d5d0; }
+.attendance-scanner-message.notice { color: #326448; background: #f0f7f0; border: 1px solid #d8e9d9; }
+.attendance-scanner-progress { color: #52675a; font-size: 11px; }
+.attendance-scanner-start { display: block; width: 100%; min-height: 45px; margin-top: 14px; padding: 0 14px; color: white; background: #28513d; border: 0; border-radius: 9px; cursor: pointer; font: inherit; font-size: 11px; font-weight: 650; }
+.attendance-scanner-start:hover:not(:disabled) { background: #1e4331; }
+.attendance-scanner-start:disabled { cursor: wait; opacity: .7; }
+.attendance-scanner-hint { margin-bottom: 0; color: #89958b; font-size: 9px; line-height: 1.5; text-align: center; }
